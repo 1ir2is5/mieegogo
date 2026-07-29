@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEE – Minecraft Education Edition | MS Learn</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner container">
+      <div class="logo">
+        <span class="logo-block logo-green"></span>
+        <span class="logo-block logo-brown"></span>
+        <span class="logo-block logo-blue"></span>
+        <span class="logo-text">MEE</span>
+      </div>
+      <nav class="main-nav">
+        <a href="#about">소개</a>
+        <a href="#features">주요 기능</a>
+        <a href="#plans">이용 플랜</a>
+        <a href="#learn">학습 모듈</a>
+        <a href="#resources">리소스</a>
+      </nav>
+      <button class="nav-toggle" aria-label="메뉴 열기">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <canvas id="blockCanvas"></canvas>
+    </div>
+    <div class="hero-content container">
+      <span class="hero-badge">Microsoft Learn 공식 소개</span>
+      <h1 class="hero-title">Minecraft Education<br /><span class="highlight">Edition</span></h1>
+      <p class="hero-subtitle">게임 기반 학습 플랫폼으로 창의력, 협업, 문제 해결 능력을 키우세요.<br />BBC Earth, NASA, 노벨평화센터와 함께 만든 몰입형 콘텐츠를 경험하세요.</p>
+      <div class="hero-actions">
+        <a href="https://learn.microsoft.com/education/windows/get-minecraft-for-education" target="_blank" class="btn btn-primary">MS Learn에서 시작하기</a>
+        <a href="#features" class="btn btn-secondary">주요 기능 보기</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">&#8595; 스크롤</div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">MS Learn 기반</span>
+        <h2 class="section-title">MEE란 무엇인가요?</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p><strong>Minecraft Education Edition(MEE)</strong>은 Microsoft가 교육 현장을 위해 특별히 설계한 게임 기반 학습 플랫폼입니다. 블록으로 이루어진 세계에서 수학, 과학, 역사, 코딩 등 다양한 과목을 탐구하고, 표준 커리큘럼에 맞춰 설계된 수백 가지 수업을 통해 모든 유형의 학습자를 지원합니다.</p>
+          <p>게임 경험이 없어도 쉽게 시작할 수 있으며, 학생들은 문제 해결, 협업, 디지털 시민의식, 비판적 사고 등 미래 직업 환경에서 필요한 핵심 역량을 개발할 수 있습니다.</p>
+          <blockquote class="about-quote">
+            "Minecraft Education는 딥 러닝을 위해 만들어진 도구입니다. 학생 참여뿐만 아니라 학생 역량 강화를 이끌어냅니다."
+            <cite>— Ryan Kelley, Valmont Academy 교장</cite>
+          </blockquote>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-icon">🌍</span>
+            <div class="stat-number" data-target="190">0</div>
+            <div class="stat-label">개국 이상에서 사용</div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-icon">📚</span>
+            <div class="stat-number" data-target="600">0</div>
+            <div class="stat-label">개 이상의 레슨 제공</div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-icon">👩‍🏫</span>
+            <div class="stat-number" data-target="35">0</div>
+            <div class="stat-label">만명+ 교육자 커뮤니티</div>
+          </div>
+          <div class="stat-card">
+            <span class="stat-icon">🏆</span>
+            <div class="stat-number" data-target="3">0</div>
+            <div class="stat-label">글로벌 파트너 (NASA, BBC Earth 등)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">MS Learn 공식 문서</span>
+        <h2 class="section-title">주요 기능</h2>
+        <p class="section-desc">Microsoft 365 A1·A3·A5 모든 플랜에서 이용 가능한 핵심 기능들입니다.</p>
+      </div>
+      <div class="features-grid" id="featuresGrid">
+
+        <div class="feature-card" data-index="0">
+          <div class="feature-icon-wrap" style="--clr:#00b050">
+            <span class="feature-icon">🎮</span>
+          </div>
+          <h3>멀티플레이어 모드</h3>
+          <p>플랫폼, 기기, 하이브리드 환경을 넘어 게임 내에서 협업할 수 있습니다. 실시간으로 학생들이 함께 세계를 구축하고 과제를 해결합니다.</p>
+          <a href="https://learn.microsoft.com/office365/servicedescriptions/office-365-platform-service-description/minecraft-education-service-description#feature-availability" target="_blank" class="feature-link">MS Learn에서 더 알아보기 →</a>
+        </div>
+
+        <div class="feature-card" data-index="1">
+          <div class="feature-icon-wrap" style="--clr:#0078d4">
+            <span class="feature-icon">💻</span>
+          </div>
+          <h3>Code Builder</h3>
+          <p>블록 기반 코딩, JavaScript, Python을 직관적인 인터페이스로 지원합니다. 코딩 결과를 게임 내에서 바로 실행하며 학습 효과를 극대화합니다.</p>
+          <a href="https://learn.microsoft.com/office365/servicedescriptions/office-365-platform-service-description/minecraft-education-service-description#feature-availability" target="_blank" class="feature-link">MS Learn에서 더 알아보기 →</a>
+        </div>
+
+        <div class="feature-card" data-index="2">
+          <div class="feature-icon-wrap" style="--clr:#8a2be2">
+            <span class="feature-icon">📖</span>
+          </div>
+          <h3>Immersive Reader</h3>
+          <p>플레이어가 텍스트를 읽고 번역하는 것을 지원합니다. 다양한 학습 스타일과 언어적 배경을 가진 학생 모두를 위한 접근성 기능입니다.</p>
+          <a href="https://learn.microsoft.com/office365/servicedescriptions/office-365-platform-service-description/minecraft-education-service-description#feature-availability" target="_blank" class="feature-link">MS Learn에서 더 알아보기 →</a>
+        </div>
+
+        <div class="feature-card" data-index="3">
+          <div class="feature-icon-wrap" style="--clr:#e8820c">
+            <span class="feature-icon">📷</span>
+          </div>
+          <h3>카메라 & Book and Quill</h3>
+          <p>게임 내 창작물을 문서화하고 내보낼 수 있습니다. 학생들이 자신의 학습 과정을 기록하고 포트폴리오를 구성하는 데 활용됩니다.</p>
+          <a href="https://learn.microsoft.com/office365/servicedescriptions/office-365-platform-service-description/minecraft-education-service-description#feature-availability" target="_blank" class="feature-link">MS Learn에서 더 알아보기 →</a>
+        </div>
+
+        <div class="feature-card" data-index="4">
+          <div class="feature-icon-wrap" style="--clr:#107c10">
+            <span class="feature-icon">🤝</span>
+          </div>
+          <h3>Microsoft Teams 연동</h3>
+          <p>Microsoft Teams 및 Flipgrid와 통합하여 평가 및 교사 제어 기능을 지원합니다. 수업 관리와 학생 모니터링을 원활하게 수행할 수 있습니다.</p>
+          <a href="https://learn.microsoft.com/office365/servicedescriptions/office-365-platform-service-description/minecraft-education-service-description#feature-availability" target="_blank" class="feature-link">MS Learn에서 더 알아보기 →</a>
+        </div>
+
+        <div class="feature-card" data-index="5">
+          <div class="feature-icon-wrap" style="--clr:#d13438">
+            <span class="feature-icon">🌐</span>
+          </div>
+          <h3>글로벌 커뮤니티</h3>
+          <p>전 세계 교육자들과 연결되어 리소스, 아이디어, 모범 사례를 공유하세요. 글로벌 Minecraft Education 커뮤니티에서 새로운 수업과 교육 자료를 발견하세요.</p>
+          <a href="https://education.minecraft.net/en-us/connect" target="_blank" class="feature-link">커뮤니티 방문하기 →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PLANS ===== -->
+  <section class="plans section" id="plans">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">라이선스 옵션</span>
+        <h2 class="section-title">이용 플랜</h2>
+        <p class="section-desc">Microsoft 365 Education 플랜 또는 독립 라이선스로 MEE를 이용할 수 있습니다.</p>
+      </div>
+      <div class="plans-grid">
+
+        <div class="plan-card">
+          <div class="plan-badge">포함됨</div>
+          <h3 class="plan-name">Microsoft 365<br/>A3 / A5</h3>
+          <ul class="plan-features">
+            <li>✅ 멀티플레이어 모드</li>
+            <li>✅ Code Builder</li>
+            <li>✅ Immersive Reader</li>
+            <li>✅ 카메라 & Book and Quill</li>
+            <li>✅ Teams 통합</li>
+          </ul>
+          <a href="https://learn.microsoft.com/office365/servicedescriptions/office-365-platform-service-description/minecraft-education-service-description" target="_blank" class="btn btn-plan">자세히 보기</a>
+        </div>
+
+        <div class="plan-card plan-featured">
+          <div class="plan-badge badge-blue">Add-on</div>
+          <h3 class="plan-name">Microsoft 365<br/>A1 for Devices</h3>
+          <ul class="plan-features">
+            <li>✅ 멀티플레이어 모드</li>
+            <li>✅ Code Builder</li>
+            <li>✅ Immersive Reader</li>
+            <li>✅ 카메라 & Book and Quill</li>
+            <li>✅ Teams 통합</li>
+          </ul>
+          <a href="https://learn.microsoft.com/microsoft-365/education/guide/0-start-baseline/baseline-products-features#classroom-tools" target="_blank" class="btn btn-plan-featured">자세히 보기</a>
+        </div>
+
+        <div class="plan-card">
+          <div class="plan-badge badge-orange">독립 구매</div>
+          <h3 class="plan-name">Minecraft Education<br/>Standalone</h3>
+          <ul class="plan-features">
+            <li>✅ 멀티플레이어 모드</li>
+            <li>✅ Code Builder</li>
+            <li>✅ Immersive Reader</li>
+            <li>✅ 카메라 & Book and Quill</li>
+            <li>✅ Teams 통합</li>
+          </ul>
+          <a href="https://aka.ms/MEEPurchaseOptions" target="_blank" class="btn btn-plan">라이선스 구매</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LEARN MODULES ===== -->
+  <section class="learn section" id="learn">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Microsoft Learn 교육 과정</span>
+        <h2 class="section-title">학습 모듈</h2>
+        <p class="section-desc">MS Learn에서 제공하는 공식 MEE 관련 트레이닝 모듈을 살펴보세요.</p>
+      </div>
+      <div class="modules-list" id="modulesList">
+
+        <div class="module-item">
+          <div class="module-meta">
+            <span class="module-level beginner">초급</span>
+            <span class="module-units">11 Units</span>
+            <span class="module-audience">K-12 교육자</span>
+          </div>
+          <h3 class="module-title">Minecraft 101: 게임 기반 학습 교실 만들기</h3>
+          <p class="module-desc">Minecraft Education를 활용한 디지털 게임 기반 학습으로 교수법을 혁신하는 방법을 배웁니다. MEE가 다른 Minecraft 버전과 어떻게 다른지, 기본 인게임 액션 수행 방법, 그리고 기존 수업을 더욱 흥미롭게 만드는 방법을 익힙니다.</p>
+          <a href="https://learn.microsoft.com/training/modules/craft-game-based-learning-classroom/" target="_blank" class="btn btn-module">모듈 시작하기</a>
+        </div>
+
+        <div class="module-item">
+          <div class="module-meta">
+            <span class="module-level beginner">초급</span>
+            <span class="module-units">10 Units</span>
+            <span class="module-audience">K-12 교육자</span>
+          </div>
+          <h3 class="module-title">Microsoft 도구로 사회·정서적 학습(SEL) 지원하기</h3>
+          <p class="module-desc">Minecraft, OneNote, Teams, Reflect 등 Microsoft 도구를 활용하여 사회·정서적 학습을 강화하는 실질적인 방법을 소개합니다. CASEL 역량 기반의 디지털 도구 활용법을 배웁니다.</p>
+          <a href="https://learn.microsoft.com/training/modules/support-social-emotional-learning/" target="_blank" class="btn btn-module">모듈 시작하기</a>
+        </div>
+
+        <div class="module-item">
+          <div class="module-meta">
+            <span class="module-level beginner">초급</span>
+            <span class="module-units">13 Units</span>
+            <span class="module-audience">K-12 교육자 · 학부모</span>
+          </div>
+          <h3 class="module-title">SEL 탐구: Minecraft Education의 마음챙김</h3>
+          <p class="module-desc">Minecraft Education의 Mindful Knight World를 통해 마음챙김의 기초를 소개합니다. 학생들이 마음챙김의 이점과 핵심 개념을 이해하도록 돕는 물리·디지털 통합 수업을 진행할 수 있습니다.</p>
+          <a href="https://learn.microsoft.com/training/modules/explore-social-emotional-learning-mindfulness-minecraft/" target="_blank" class="btn btn-module">모듈 시작하기</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESOURCES ===== -->
+  <section class="resources section" id="resources">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">공식 링크</span>
+        <h2 class="section-title">유용한 리소스</h2>
+      </div>
+      <div class="resources-grid">
+        <a href="https://aka.ms/MEEsetup" target="_blank" class="resource-card">
+          <span class="resource-icon">🚀</span>
+          <h4>시작하기</h4>
+          <p>MEE 무료 체험 다운로드 및 설정 가이드</p>
+        </a>
+        <a href="https://aka.ms/MEEPurchaseOptions" target="_blank" class="resource-card">
+          <span class="resource-icon">🛒</span>
+          <h4>라이선스 구매</h4>
+          <p>학교 및 기관을 위한 라이선스 옵션 안내</p>
+        </a>
+        <a href="https://aka.ms/MEEManageLicenses" target="_blank" class="resource-card">
+          <span class="resource-icon">⚙️</span>
+          <h4>라이선스 관리</h4>
+          <p>IT 관리자를 위한 라이선스 관리 가이드</p>
+        </a>
+        <a href="https://aka.ms/meetraining" target="_blank" class="resource-card">
+          <span class="resource-icon">🎓</span>
+          <h4>교육자 트레이닝</h4>
+          <p>교사를 위한 MEE 인증 및 교육 과정</p>
+        </a>
+        <a href="https://aka.ms/meelessons" target="_blank" class="resource-card">
+          <span class="resource-icon">📋</span>
+          <h4>수업 탐색</h4>
+          <p>수백 가지 준비된 수업 및 커리큘럼 탐색</p>
+        </a>
+        <a href="https://aka.ms/minecraftedusupport" target="_blank" class="resource-card">
+          <span class="resource-icon">🆘</span>
+          <h4>지원 센터</h4>
+          <p>기술 지원 및 자주 묻는 질문</p>
+        </a>
+        <a href="https://education.minecraft.net/en-us/connect" target="_blank" class="resource-card">
+          <span class="resource-icon">👥</span>
+          <h4>교육자 커뮤니티</h4>
+          <p>전 세계 교육자들과 연결되고 자료를 공유하세요</p>
+        </a>
+        <a href="https://learn.microsoft.com/office365/servicedescriptions/office-365-platform-service-description/minecraft-education-service-description" target="_blank" class="resource-card">
+          <span class="resource-icon">📄</span>
+          <h4>서비스 설명서</h4>
+          <p>MS Learn 공식 MEE 서비스 설명 문서</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <span class="logo-block logo-green"></span>
+          <span class="logo-block logo-brown"></span>
+          <span class="logo-block logo-blue"></span>
+          <strong>MEE Explorer</strong>
+        </div>
+        <p class="footer-note">본 페이지는 <a href="https://learn.microsoft.com" target="_blank">Microsoft Learn</a> 공식 문서를 기반으로 제작되었습니다.</p>
+        <p class="footer-sources">
+          Sources:
+          <a href="https://learn.microsoft.com/office365/servicedescriptions/office-365-platform-service-description/minecraft-education-service-description" target="_blank">MEE Service Description</a> ·
+          <a href="https://learn.microsoft.com/education/windows/get-minecraft-for-education" target="_blank">Get &amp; Deploy MEE</a> ·
+          <a href="https://learn.microsoft.com/training/modules/craft-game-based-learning-classroom/" target="_blank">Minecraft 101 Module</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="맨 위로">↑</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
